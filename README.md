@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pratham Garg</h1>
+<!-- <h1 align="center">Hi 👋, I'm Pratham Garg</h1>
 <h3 align="center">💻 Passionate Backend Developer | 🚀 MERN Stack | 📊 Building Scalable Systems</h3>
 
 
@@ -32,4 +32,243 @@
   <a href="holopin.io/@150202pratham">
     <img src="https://holopin.me/150202pratham" alt="Holopin Board" />
   </a>
+</p> -->
+
+
+<div align="center">
+
+# Hi, I'm Pratham Garg
+
+### Backend Software Engineer | Java • Spring Boot • MERN • Linux • System Design
+
+Building reliable software through strong engineering fundamentals.
+
+<p>
+<a href="https://komarev.com/ghpvc/?username=150202-Pratham">
+<img src="https://komarev.com/ghpvc/?username=150202-Pratham&label=Profile%20Views&color=0e75b6&style=flat"/>
+</a>
 </p>
+
+</div>
+
+---
+
+# 💫 About Me
+
+I'm a software engineering student passionate about backend development, Linux programming, and building reliable software.
+
+I enjoy solving algorithmic problems, writing clean and maintainable code, and continuously improving my understanding of software engineering fundamentals.
+
+Currently focusing on Java, Spring Boot, Data Structures & Algorithms, Linux Programming, and System Design.
+
+- 🌱 Currently learning **Spring Boot**, **Advanced Java**, and **System Design**
+
+- 🧠 Solving **Data Structures & Algorithms** using Java
+
+- 🐧 Building Linux utilities in C
+
+- 💬 Ask me about **Java, MERN, Spring Boot, C, DSA**
+
+- 📫 **prathamgarg1502@gmail.com**
+
+---
+
+# 🚀 Featured Projects
+
+## 📚 NotionX
+
+Learning Management System built using the MERN Stack with authentication, course management and AI-powered learning assistance.
+
+---
+
+## 🐧 CopyImplementation
+
+Custom implementation of the Linux **cp** command using C.
+
+**Highlights**
+
+- File Handling
+- Error Handling
+- Command Line Arguments
+- Modular Programming
+
+---
+
+## 📜 AuditlogImplementation
+
+Command-line Audit Logging Utility written in C.
+
+**Highlights**
+
+- Timestamp Logging
+- File-based Audit Logs
+- Modular Architecture
+- Command Line Interface
+
+---
+
+## 📊 Sorting Benchmark Framework
+
+Benchmarking framework for analysing sorting algorithms.
+
+Implemented
+
+- Bubble Sort
+- Insertion Sort
+- Selection Sort
+- Quick Sort
+- Merge Sort
+- Heap Sort
+
+Features
+
+- CSV Report Generation
+- Performance Analysis
+- Complexity Visualization
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=java,c,js,python"/>
+
+</p>
+
+### Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+
+</p>
+
+### Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+
+</p>
+
+### Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
+
+</p>
+
+### Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,firebase,vscode"/>
+
+</p>
+
+---
+
+# 📖 Current Focus
+
+✔ Advanced Java
+
+✔ Spring Boot
+
+✔ Backend Development
+
+✔ Linux Programming
+
+✔ Data Structures & Algorithms
+
+✔ System Design
+
+---
+
+# 💡 Engineering Philosophy
+
+> Write clean code.
+
+> Understand the fundamentals.
+
+> Optimize before scaling.
+
+> Build software that lasts.
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://linkedin.com/in/pratham-garg-11a945231">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:prathamgarg1502@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+<a href="https://leetcode.com/pratham1502">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116"/>
+</a>
+
+<a href="https://discord.gg/prathamgarg_1612">
+<img src="https://skillicons.dev/icons?i=discord"/>
+</a>
+
+</p>
+
+---
+
+# 📈 GitHub Statistics
+
+<p align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=150202-Pratham&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=150202-Pratham&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=150202-Pratham&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏅 Holopin Badges
+
+<p align="center">
+
+<a href="https://holopin.io/@150202pratham">
+
+<img src="https://holopin.me/150202pratham"/>
+
+</a>
+
+</p>
+
+---
+
+# 🎯 2026 Goals
+
+- Master Spring Boot
+- Become proficient in Backend Engineering
+- Strengthen DSA & Problem Solving
+- Learn Advanced System Design
+- Build production-quality software
+- Contribute to Open Source
+
+---
+
+<div align="center">
+
+### ⭐ "Strong fundamentals build great engineers."
+
+</div>
