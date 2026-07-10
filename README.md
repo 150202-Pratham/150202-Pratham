@@ -35,7 +35,7 @@
 </p> -->
 
 
-<div align="center">
+<!-- <div align="center">
 
 # Hi, I'm Pratham Garg
 
@@ -269,6 +269,259 @@ Features
 
 <div align="center">
 
-### ⭐ "Strong fundamentals build great engineers."
+### ⭐ "Strong fundamentals build great engineers." -->
+
+<!-- </div> -->
+
+# Hi 👋, I'm Pratham Garg
+
+### Backend Software Engineer | Java • Spring Boot • MERN • Linux • System Design
+
+> *Building software through strong engineering fundamentals.*
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Software+Engineer;Java+Developer;Spring+Boot+Enthusiast;Linux+Programmer;MERN+Stack+Developer;Always+Learning..." />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=150202-Pratham&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</p>
+
+---
+
+# 💫 About Me
+
+I'm a Software Engineering student passionate about backend development, Linux programming, and building reliable software.
+
+My interests revolve around **Java, Spring Boot, MERN Stack, Linux Programming, System Design, and Data Structures & Algorithms**.
+
+- 🌱 Currently learning **Spring Boot, Advanced Java & System Design**
+- 🧠 Solving **Data Structures & Algorithms** using Java
+- 🐧 Exploring **Linux System Programming**
+- 💻 Interested in **Backend Development & Software Engineering**
+- 🤝 Open to collaborating on **Backend & Full Stack Projects**
+- 📫 **prathamgarg1502@gmail.com**
+
+---
+
+# 🚀 Featured Projects
+
+## 🛒 Almora
+Modern MERN-based **E-commerce Web Application**.
+
+**Highlights**
+- User Authentication
+- Product Catalog
+- Shopping Cart
+- Order Management
+- REST APIs
+- Responsive UI
+
+**Tech Stack:** React • Node.js • Express • MongoDB
+
+---
+
+## 📚 NotionX
+Learning Management System built using the MERN Stack.
+
+- Authentication
+- Course Management
+- AI-assisted Learning
+- Responsive Dashboard
+
+---
+
+## 🎓 Campus Connect
+Campus communication platform.
+
+- Student Interaction
+- Announcements
+- Event Updates
+- Responsive Interface
+
+---
+
+## 🌦 Atmos
+Weather application using external APIs.
+
+- Live Weather
+- City Search
+- API Integration
+- Responsive UI
+
+---
+
+## 📊 Sorting Benchmark Framework
+
+Implemented:
+- Bubble Sort
+- Insertion Sort
+- Selection Sort
+- Quick Sort
+- Merge Sort
+- Heap Sort
+
+Features:
+- Benchmarking
+- CSV Generation
+- Excel Visualization
+- Complexity Analysis
+
+---
+
+## 🐧 CopyImplementation
+
+Linux **cp** command implementation in C.
+
+- File Handling
+- Error Handling
+- Modular Programming
+
+---
+
+## 📜 AuditlogImplementation
+
+Audit Logging Utility written in C.
+
+- Timestamp Logging
+- CLI Utility
+- File Management
+- Modular Architecture
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,c,js,python,sql"/>
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,firebase,vscode"/>
+</p>
+
+---
+
+# 📚 Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems
+- Database Management Systems
+- Computer Networks
+- System Design
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=150202-Pratham&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=150202-Pratham&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=150202-Pratham&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=150202-Pratham&theme=tokyo-night"/>
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=150202-Pratham&theme=tokyonight&row=1&column=7"/>
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/pratham-garg-11a945231">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:prathamgarg1502@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/pratham1502">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://discord.gg/prathamgarg_1612">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 🏅 Holopin
+
+<p align="center">
+<a href="https://holopin.io/@150202pratham">
+<img src="https://holopin.me/150202pratham"/>
+</a>
+</p>
+
+---
+
+# 💡 Engineering Philosophy
+
+> **"Strong fundamentals build great engineers."**
+
+I believe that understanding systems deeply, writing maintainable code, and continuously learning are the foundations of becoming a great software engineer.
+
+---
+
+# 🎯 2026 Goals
+
+- Master Spring Boot
+- Strengthen Backend Development
+- Improve System Design
+- Solve More DSA Problems
+- Build Production-Ready Applications
+- Contribute to Open Source
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Always Learning • Always Building**
 
 </div>
+
