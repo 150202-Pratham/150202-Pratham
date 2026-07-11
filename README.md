@@ -1,4 +1,4 @@
-<!-- <h1 align="center">Hi 👋, I'm Pratham Garg</h1>
+<!-- <h1 align="center">Hi , I'm Pratham Garg</h1>
 <h3 align="center">💻 Passionate Backend Developer | 🚀 MERN Stack | 📊 Building Scalable Systems</h3>
 
 
