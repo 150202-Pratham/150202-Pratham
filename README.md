@@ -21,19 +21,11 @@ Software engineering student focused on backend systems, Linux programming and r
 
 Member of **University Coding Academy** ([@kaksha-dev](https://github.com/kaksha-dev), 2024) and open source contributor at **[@Open-Source-Chandigarh](https://github.com/Open-Source-Chandigarh)**.
 
-```bash
-$ whoami
-pratham-garg · backend-engineer · he/him
+<div align="center">
 
-$ currently --learning
-spring-boot  advanced-java  system-design
+<img src="https://raw.githubusercontent.com/150202-Pratham/150202-Pratham/main/assets/sysfetch.svg" alt="Terminal-style profile card for Pratham Garg" width="640" />
 
-$ currently --exploring
-linux-system-programming  dsa-in-java
-
-$ status
-open to backend and full-stack collaboration
-```
+</div>
 
 <br/>
 
@@ -162,12 +154,19 @@ Experiments, utilities and coursework.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=150202-Pratham&show_icons=true&hide_border=true&bg_color=00000000&title_color=00E5FF&icon_color=7C4DFF&text_color=9CA3AF" alt="GitHub stats card" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=150202-Pratham&layout=compact&hide_border=true&bg_color=00000000&title_color=00E5FF&text_color=9CA3AF" alt="Top languages card" />
+<img src="https://raw.githubusercontent.com/150202-Pratham/150202-Pratham/main/assets/stats.svg" alt="GitHub stats and language breakdown" width="800" />
 
 <img src="https://streak-stats.demolab.com/?user=150202-Pratham&hide_border=true&background=00000000&ring=7C4DFF&fire=00E5FF&currStreakNum=00E5FF&currStreakLabel=7C4DFF&sideNums=9CA3AF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub streak stats" />
 
-<img src="https://raw.githubusercontent.com/150202-Pratham/150202-Pratham/output/github-snake-dark.svg" alt="Contribution snake animation" />
+</div>
+
+<br/>
+
+## Badges
+
+<div align="center">
+
+<a href="https://holopin.io/@150202pratham"><img src="https://holopin.me/150202pratham" alt="Holopin badge board" width="800" /></a>
 
 </div>
 
@@ -190,8 +189,6 @@ Contributing to **[Open-Source-Chandigarh](https://github.com/Open-Source-Chandi
 <a href="https://leetcode.com/pratham1502"><img src="https://img.shields.io/badge/-LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=7C4DFF" alt="LeetCode profile" /></a>
 <a href="https://discord.gg/prathamgarg_1612"><img src="https://img.shields.io/badge/-Discord-0D1117?style=for-the-badge&logo=discord&logoColor=7C4DFF" alt="Discord" /></a>
 <a href="https://github.com/150202-Pratham"><img src="https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub profile" /></a>
-
-<a href="https://holopin.io/@150202pratham"><img src="https://holopin.me/150202pratham" alt="Holopin badge board" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:7C4DFF" alt="Gradient divider" />
 
