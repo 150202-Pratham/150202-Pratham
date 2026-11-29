@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="572" viewBox="0 0 640 572" role="img" aria-label="Pratham Garg terminal profile card">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient></defs>
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:14px;fill:#C9D1D9}.l{animation:f .25s both}.c{animation:b 1s steps(1) infinite}@keyframes f{from{opacity:0}to{opacity:1}}@keyframes b{50%{opacity:0}}</style>
+<rect x="1" y="1" width="638" height="570" rx="12" fill="#0B0F19" stroke="#1F2937"/>
+<rect x="1" y="1" width="638" height="3" rx="1.5" fill="url(#g)"/>
+<path d="M1 13a12 12 0 0 1 12-12h614a12 12 0 0 1 12 12v22H1z" fill="#111827"/>
+<circle cx="24" cy="20" r="6" fill="#FF5F56"/><circle cx="44" cy="20" r="6" fill="#FFBD2E"/><circle cx="64" cy="20" r="6" fill="#27C93F"/>
+<text x="320" y="25" text-anchor="middle" style="fill:#6B7280;font-size:13px">bash — pratham@github</text>
+<text class="l" style="animation-delay:0.00s" x="28" y="70" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">pratham@github</tspan><tspan>:~$ ./sysfetch</tspan></text>
+<text class="l" style="animation-delay:0.11s" x="28" y="92" xml:space="preserve"><tspan style="fill:#A78BFA;font-weight:700">Pratham Garg</tspan></text>
+<text class="l" style="animation-delay:0.22s" x="28" y="114" xml:space="preserve"><tspan style="fill:#3B4252">--------------------------------</tspan></text>
+<text class="l" style="animation-delay:0.33s" x="28" y="136" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Uptime</tspan><tspan style="fill:#3B4252"> ..................................... </tspan><tspan>Coding since 2024</tspan></text>
+<text class="l" style="animation-delay:0.44s" x="28" y="158" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Version</tspan><tspan style="fill:#3B4252"> ......................... </tspan><tspan>Software Engineering Student</tspan></text>
+<text class="l" style="animation-delay:0.55s" x="28" y="180" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Kernel</tspan><tspan style="fill:#3B4252"> ...................................... </tspan><tspan>Backend Engineer</tspan></text>
+<text class="l" style="animation-delay:0.66s" x="28" y="202" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Focus</tspan><tspan style="fill:#3B4252"> ....................... </tspan><tspan>Java, Spring Boot, System Design</tspan></text>
+<text class="l" style="animation-delay:0.77s" x="28" y="224" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Communities</tspan><tspan style="fill:#3B4252"> ..... </tspan><tspan>Kaksha Dev, Open Source Chandigarh, LeetCode</tspan></text>
+<text class="l" style="animation-delay:0.99s" x="28" y="268" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Languages.Programming</tspan><tspan style="fill:#3B4252"> ............ </tspan><tspan>Java, C, JavaScript, Python</tspan></text>
+<text class="l" style="animation-delay:1.10s" x="28" y="290" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Stack.Backend</tspan><tspan style="fill:#3B4252"> .................. </tspan><tspan>Spring Boot, Node.js, Express</tspan></text>
+<text class="l" style="animation-delay:1.21s" x="28" y="312" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Stack.Frontend</tspan><tspan style="fill:#3B4252"> ..................... </tspan><tspan>React, Tailwind, HTML/CSS</tspan></text>
+<text class="l" style="animation-delay:1.32s" x="28" y="334" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Stack.Database</tspan><tspan style="fill:#3B4252"> ................................ </tspan><tspan>MongoDB, MySQL</tspan></text>
+<text class="l" style="animation-delay:1.43s" x="28" y="356" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Stack.Tools</tspan><tspan style="fill:#3B4252"> ...................... </tspan><tspan>Linux, Git, Docker, Postman</tspan></text>
+<text class="l" style="animation-delay:1.54s" x="28" y="378" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">FunFact</tspan><tspan style="fill:#3B4252"> ............................. </tspan><tspan>I read man pages for fun</tspan></text>
+<text class="l" style="animation-delay:1.76s" x="28" y="422" xml:space="preserve"><tspan style="fill:#6B7280;font-weight:700">- Contact --------------------</tspan></text>
+<text class="l" style="animation-delay:1.87s" x="28" y="444" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">LinkedIn</tspan><tspan style="fill:#3B4252"> .......................... </tspan><tspan>/in/pratham-garg-11a945231</tspan></text>
+<text class="l" style="animation-delay:1.98s" x="28" y="466" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Email</tspan><tspan style="fill:#3B4252"> .............................. </tspan><tspan>prathamgarg1502@gmail.com</tspan></text>
+<text class="l" style="animation-delay:2.09s" x="28" y="488" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">LeetCode</tspan><tspan style="fill:#3B4252"> ........................................ </tspan><tspan>/pratham1502</tspan></text>
+<text class="l" style="animation-delay:2.20s" x="28" y="510" xml:space="preserve"><tspan style="fill:#00E5FF;font-weight:700">Discord</tspan><tspan style="fill:#3B4252"> .......................... </tspan><tspan>discord.gg/prathamgarg_1612</tspan></text>
+<rect class="c" x="28" y="520" width="8" height="15" fill="#00E5FF"/>
+</svg>
