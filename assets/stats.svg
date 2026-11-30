@@ -6,7 +6,7 @@
 <rect x="40" y="34" width="14" height="3" rx="1.5" fill="#00E5FF"/>
 <text class="v" x="40" y="66">31</text><text class="k" x="40" y="84">Repos</text>
 <rect x="165" y="34" width="14" height="3" rx="1.5" fill="#7C4DFF"/>
-<text class="v" x="165" y="66">342</text><text class="k" x="165" y="84">Commits (1y)</text>
+<text class="v" x="165" y="66">347</text><text class="k" x="165" y="84">Commits (1y)</text>
 <rect x="290" y="34" width="14" height="3" rx="1.5" fill="#00E5FF"/>
 <text class="v" x="290" y="66">83</text><text class="k" x="290" y="84">PRs</text>
 <rect x="415" y="34" width="14" height="3" rx="1.5" fill="#7C4DFF"/>
