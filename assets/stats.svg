@@ -6,7 +6,7 @@
 <rect x="40" y="34" width="14" height="3" rx="1.5" fill="#00E5FF"/>
 <text class="v" x="40" y="66">32</text><text class="k" x="40" y="84">Repos</text>
 <rect x="165" y="34" width="14" height="3" rx="1.5" fill="#7C4DFF"/>
-<text class="v" x="165" y="66">380</text><text class="k" x="165" y="84">Commits (1y)</text>
+<text class="v" x="165" y="66">382</text><text class="k" x="165" y="84">Commits (1y)</text>
 <rect x="290" y="34" width="14" height="3" rx="1.5" fill="#00E5FF"/>
 <text class="v" x="290" y="66">85</text><text class="k" x="290" y="84">PRs</text>
 <rect x="415" y="34" width="14" height="3" rx="1.5" fill="#7C4DFF"/>
@@ -16,14 +16,14 @@
 <rect x="665" y="34" width="14" height="3" rx="1.5" fill="#7C4DFF"/>
 <text class="v" x="665" y="66">5</text><text class="k" x="665" y="84">Followers</text>
 <text class="h" x="40" y="128">LANGUAGES BREAKDOWN</text>
-<circle cx="44" cy="156" r="4" fill="#f1e05a"/><text class="n" x="56" y="160">JavaScript</text><text class="p" x="150" y="160">39.1%</text><text class="b" x="210" y="160" xml:space="preserve"><tspan fill="#f1e05a">10101010</tspan><tspan fill="#2A3140">000000000000</tspan></text>
-<circle cx="44" cy="188" r="4" fill="#3178c6"/><text class="n" x="56" y="192">TypeScript</text><text class="p" x="150" y="192">22.2%</text><text class="b" x="210" y="192" xml:space="preserve"><tspan fill="#3178c6">1010</tspan><tspan fill="#2A3140">0000000000000000</tspan></text>
-<circle cx="44" cy="220" r="4" fill="#b07219"/><text class="n" x="56" y="224">Java</text><text class="p" x="150" y="224">16.5%</text><text class="b" x="210" y="224" xml:space="preserve"><tspan fill="#b07219">101</tspan><tspan fill="#2A3140">00000000000000000</tspan></text>
-<circle cx="44" cy="252" r="4" fill="#663399"/><text class="n" x="56" y="256">CSS</text><text class="p" x="150" y="256">6.1%</text><text class="b" x="210" y="256" xml:space="preserve"><tspan fill="#663399">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
-<circle cx="44" cy="284" r="4" fill="#e34c26"/><text class="n" x="56" y="288">HTML</text><text class="p" x="150" y="288">5.1%</text><text class="b" x="210" y="288" xml:space="preserve"><tspan fill="#e34c26">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
-<circle cx="424" cy="156" r="4" fill="#3572A5"/><text class="n" x="436" y="160">Python</text><text class="p" x="530" y="160">4.1%</text><text class="b" x="590" y="160" xml:space="preserve"><tspan fill="#3572A5">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
-<circle cx="424" cy="188" r="4" fill="#555555"/><text class="n" x="436" y="192">C</text><text class="p" x="530" y="192">3.3%</text><text class="b" x="590" y="192" xml:space="preserve"><tspan fill="#555555">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
-<circle cx="424" cy="220" r="4" fill="#F05138"/><text class="n" x="436" y="224">Swift</text><text class="p" x="530" y="224">3.2%</text><text class="b" x="590" y="224" xml:space="preserve"><tspan fill="#F05138">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
+<circle cx="44" cy="156" r="4" fill="#f1e05a"/><text class="n" x="56" y="160">JavaScript</text><text class="p" x="150" y="160">38.8%</text><text class="b" x="210" y="160" xml:space="preserve"><tspan fill="#f1e05a">10101010</tspan><tspan fill="#2A3140">000000000000</tspan></text>
+<circle cx="44" cy="188" r="4" fill="#3178c6"/><text class="n" x="56" y="192">TypeScript</text><text class="p" x="150" y="192">21.5%</text><text class="b" x="210" y="192" xml:space="preserve"><tspan fill="#3178c6">1010</tspan><tspan fill="#2A3140">0000000000000000</tspan></text>
+<circle cx="44" cy="220" r="4" fill="#b07219"/><text class="n" x="56" y="224">Java</text><text class="p" x="150" y="224">18.3%</text><text class="b" x="210" y="224" xml:space="preserve"><tspan fill="#b07219">1010</tspan><tspan fill="#2A3140">0000000000000000</tspan></text>
+<circle cx="44" cy="252" r="4" fill="#663399"/><text class="n" x="56" y="256">CSS</text><text class="p" x="150" y="256">5.9%</text><text class="b" x="210" y="256" xml:space="preserve"><tspan fill="#663399">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
+<circle cx="44" cy="284" r="4" fill="#e34c26"/><text class="n" x="56" y="288">HTML</text><text class="p" x="150" y="288">4.9%</text><text class="b" x="210" y="288" xml:space="preserve"><tspan fill="#e34c26">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
+<circle cx="424" cy="156" r="4" fill="#3572A5"/><text class="n" x="436" y="160">Python</text><text class="p" x="530" y="160">4.0%</text><text class="b" x="590" y="160" xml:space="preserve"><tspan fill="#3572A5">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
+<circle cx="424" cy="188" r="4" fill="#555555"/><text class="n" x="436" y="192">C</text><text class="p" x="530" y="192">3.2%</text><text class="b" x="590" y="192" xml:space="preserve"><tspan fill="#555555">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
+<circle cx="424" cy="220" r="4" fill="#F05138"/><text class="n" x="436" y="224">Swift</text><text class="p" x="530" y="224">3.1%</text><text class="b" x="590" y="224" xml:space="preserve"><tspan fill="#F05138">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
 <circle cx="424" cy="252" r="4" fill="#012456"/><text class="n" x="436" y="256">PowerShell</text><text class="p" x="530" y="256">0.2%</text><text class="b" x="590" y="256" xml:space="preserve"><tspan fill="#012456">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
 <circle cx="424" cy="284" r="4" fill="#427819"/><text class="n" x="436" y="288">Makefile</text><text class="p" x="530" y="288">0.1%</text><text class="b" x="590" y="288" xml:space="preserve"><tspan fill="#427819">1</tspan><tspan fill="#2A3140">0000000000000000000</tspan></text>
 </svg>
